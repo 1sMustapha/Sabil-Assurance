@@ -2,7 +2,7 @@
 
 <img src="assets/logo-sabil.png" alt="Sabil Assurance" width="260">
 
-### L'assurance auto, sans le charabia.
+### Roulez l'esprit tranquille, nous nous occupons du reste.
 
 **Site vitrine + espace de gestion pour une agence d'assurance automobile à Berrechid (Maroc).**
 
@@ -183,12 +183,14 @@ Chaque rôle voit un menu adapté et ne peut ouvrir que les pages auxquelles il 
 
 ## 🚀 Perspectives : backend, base de données et MERISE
 
-La suite du projet est déjà planifiée :
+À ce jour, je n'ai pas encore terminé la phase d'analyse du projet : l'étude MERISE et la création des tables de la base de données sont **en cours**. Voici les étapes que je vais réaliser par la suite :
 
-1. **Analyse MERISE** : modélisation du système d'information (MCD, MLD, MPD) pour structurer les données et les règles de gestion.
-2. **Base de données** : création d'une base relationnelle à partir du modèle MERISE.
-3. **Backend** : API et authentification sécurisée, remplacement de `localStorage` par de vrais appels réseau.
+1. **Analyse MERISE** : modélisation du système d'information avec le **MCD** (modèle conceptuel de données) et le **MLD** (modèle logique de données), pour définir les entités, les relations et les règles de gestion.
+2. **Base de données** : création des tables de la base relationnelle à partir du MLD.
+3. **Backend** : API et authentification sécurisée, remplacement de `localStorage` par une vraie base de données et de vrais appels réseau.
 4. **Fonctions avancées** : gestion réelle des rôles, envoi d'e-mails, documents PDF, statistiques.
+
+Une fois cette phase d'analyse terminée, je modifierai le projet pour lui ajouter une base de données et un stockage côté serveur.
 
 ---
 
@@ -274,6 +276,6 @@ Sabil-Assurance/
 
 <div align="center">
 
-**Sabil Assurance** — *L'assurance auto, sans le charabia.*
+**Sabil Assurance** — *Roulez l'esprit tranquille, nous nous occupons du reste.*
 
 </div>
