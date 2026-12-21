@@ -2,7 +2,7 @@
 
 <img src="assets/logo-sabil.png" alt="Sabil Assurance" width="260">
 
-### L'assurance auto, sans le charabia.
+### Roulez l'esprit tranquille, nous nous occupons du reste.
 
 **Site vitrine + espace de gestion pour une agence d'assurance automobile à Berrechid (Maroc).**
 
@@ -10,7 +10,6 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/fr/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/fr/docs/Web/JavaScript)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_CDN-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Responsive](https://img.shields.io/badge/Responsive-Mobile--first-0066cc?style=for-the-badge)](#-design--expérience)
 [![Vibe Coding](https://img.shields.io/badge/Conçu_en-Vibe_Coding_avec_l'IA-7c3aed?style=for-the-badge)](#-mon-premier-projet-en-vibe-coding)
 
 </div>
@@ -19,15 +18,14 @@
 
 ## 📌 Présentation
 
-**Sabil Assurance** est un projet web complet qui réunit deux univers :
+**Sabil Assurance** réunit deux parties :
 
-1. **Un site vitrine** moderne pour présenter l'agence, ses services, ses formules d'assurance auto, ses garanties, les avis clients, l'agence et un formulaire de contact.
-2. **Un espace de gestion interne** (application web) qui permet de suivre tout le cycle de vie d'un contrat d'assurance automobile :
-   **Client → Véhicule → Devis → Police (contrat) → Paiement → Sinistre**.
+1. **Un site vitrine** : présentation de l'agence, services, formules d'assurance auto, garanties, avis clients, agence et formulaire de contact.
+2. **Un espace de gestion** : suivi du cycle de vie d'un contrat auto : **Client → Véhicule → Devis → Police → Paiement → Sinistre**.
 
-Le projet est **100 % front-end** : HTML, CSS et JavaScript, sans framework ni étape de build. Les données sont enregistrées **localement dans le navigateur** (`localStorage`).
+Le projet est **100 % front-end** (HTML, CSS, JavaScript, sans framework ni étape de build). Les données sont enregistrées **localement dans le navigateur** (`localStorage`).
 
-> **Statut :** version front-end fonctionnelle (prototype avancé). Le backend et la base de données seront ajoutés après la phase d'analyse **MERISE**.
+> **Statut :** version front-end fonctionnelle. Le backend et la base de données seront ajoutés après la phase d'analyse **MERISE**.
 
 ---
 
@@ -35,65 +33,49 @@ Le projet est **100 % front-end** : HTML, CSS et JavaScript, sans framework ni �
 
 **Sabil Assurance est mon premier projet réalisé en *vibe coding* avec l'intelligence artificielle.**
 
-Le *vibe coding* est une nouvelle façon de développer : on décrit ce que l'on veut, l'IA génère le code, et on guide, teste, corrige et améliore le résultat jusqu'à obtenir un produit qui correspond exactement à l'idée de départ.
-
-Ce projet montre comment un développeur peut, aujourd'hui, transformer une idée en application concrète en s'appuyant sur l'IA :
-
-- **Une idée claire** : digitaliser l'expérience d'une agence d'assurance automobile.
-- **Un dialogue continu avec l'IA** : chaque page, chaque fonction et chaque détail de design a été décrit, généré, testé puis affiné.
-- **Une démarche moderne** : suivre de près les tendances actuelles du web (design épuré, mobile-first, mode sombre, accessibilité) et utiliser l'IA comme un véritable partenaire de développement.
-
-Ce projet est la preuve que **l'IA ne remplace pas la réflexion** : elle amplifie la capacité à créer. L'important reste de savoir **quoi** construire, **pour qui**, et **pourquoi**.
+Le *vibe coding* consiste à décrire ce que l'on veut, laisser l'IA générer le code, puis tester, corriger et améliorer le résultat. Ce projet montre comment une idée claire peut devenir une application concrète quand on utilise l'IA comme partenaire de développement : l'important reste de savoir **quoi** construire, **pour qui** et **pourquoi**.
 
 ---
 
 ## 🎯 Le rôle du projet
 
-Le projet répond à un besoin réel d'une agence d'assurance automobile :
-
 | Pour qui ? | Ce que le projet apporte |
 |---|---|
-| **Le visiteur** | Découvrir l'agence, comprendre les formules et garanties, demander un devis ou contacter l'agence. |
-| **Le client** | Accéder à son espace personnel : ses voitures, ses contrats, ses sinistres. |
-| **L'agent / conseiller** | Gérer les clients, les véhicules, les devis, les polices et les paiements. |
-| **Le gestionnaire sinistres** | Suivre les déclarations de sinistres, les expertises et les étapes de traitement. |
-| **L'administrateur** | Superviser toute l'activité, gérer les utilisateurs, la sécurité et les paramètres du site. |
+| **Le visiteur** | Découvrir l'agence, les formules et les garanties, demander un devis ou contacter l'agence. |
+| **Le client** | Accéder à son espace : ses voitures, ses contrats, ses sinistres. |
+| **L'agent** | Gérer les clients, véhicules, devis, polices et paiements. |
+| **Le gestionnaire sinistres** | Suivre les déclarations, les expertises et les étapes de traitement. |
+| **L'administrateur** | Superviser l'activité, les utilisateurs, la sécurité et les paramètres. |
 
 ---
 
 ## ✨ Fonctionnalités
 
 ### Site vitrine (`index.html`)
-- Page d'accueil complète : services, formules, étapes, garanties, avis, agence, contact, FAQ.
-- Design sobre et lisible, inspiré des standards actuels (type Apple).
-- Mode clair / mode sombre.
-- Menu mobile, navigation fluide, animations d'apparition au défilement.
-- Formulaire de contact avec validation des champs en français.
+- Présentation complète : services, formules, étapes, garanties, avis, agence, contact, FAQ.
+- Mode clair / mode sombre, menu mobile, animations au défilement.
+- Formulaire de contact avec validation des champs.
 
 ### Espace de gestion
-- **Authentification** : connexion, session avec expiration, blocage après plusieurs tentatives, option de vérification en deux étapes (2FA).
+- **Authentification** : session avec expiration, blocage après plusieurs tentatives, vérification en deux étapes (2FA).
 - **Tableau de bord** : indicateurs clés et activité récente.
 - **Gestion complète (CRUD)** : clients, véhicules, devis, polices, paiements, sinistres, utilisateurs.
-- **Devis & polices** : calcul des primes, garanties, taxes, total TTC, conversion d'un devis accepté en police.
-- **Sinistres** : déclaration, constat amiable, pièces jointes, suivi par étapes, gestionnaire dédié.
-- **Documents imprimables** : devis, attestation, déclaration de sinistre, constat amiable, reçu, accusé, fiche client, fiche véhicule (impression navigateur).
+- **Devis & polices** : calcul des primes, garanties, taxes, total TTC, conversion d'un devis en police.
+- **Sinistres** : déclaration, constat amiable, pièces jointes, suivi par étapes.
+- **Documents imprimables** : devis, attestation, déclaration, constat, reçu, accusé, fiche client, fiche véhicule.
 - **Recherche, filtres, tri et pagination** dans les tableaux.
-- **Espace client** : mes voitures, mes contrats, mes sinistres.
-- **Compte** : modification du profil, sécurité du compte, préférences d'affichage.
-- **Super admin** : identité du site, coordonnées de l'agence, apparence, modules et annonces, politique de sécurité, permissions par rôle, sauvegardes des données, journal d'audit.
+- **Super admin** : identité du site, coordonnées, apparence, modules, sécurité, permissions, sauvegardes, journal d'audit.
 
 ---
 
-## 👥 Les rôles et les accès
+## 👥 Rôles et accès
 
 | Rôle | Accès principaux |
 |---|---|
-| **Administrateur** | Tout l'espace : clients, véhicules, devis, polices, paiements, sinistres, utilisateurs, super admin, paramètres. |
-| **Agent / Conseiller** | Clients, véhicules, devis, polices, paiements. |
+| **Administrateur** | Tout l'espace, plus utilisateurs, super admin et paramètres. |
+| **Agent** | Clients, véhicules, devis, polices, paiements. |
 | **Gestionnaire sinistres** | Sinistres uniquement. |
 | **Client** | Mes voitures, mes contrats, mes sinistres. |
-
-Chaque rôle voit un menu adapté et ne peut ouvrir que les pages auxquelles il a droit.
 
 ### 🔑 Comptes de démonstration
 
@@ -108,7 +90,7 @@ Chaque rôle voit un menu adapté et ne peut ouvrir que les pages auxquelles il 
 
 ---
 
-## 🗂️ Les pages du projet
+## 🗂️ Pages du projet
 
 | Page | Rôle |
 |---|---|
@@ -130,17 +112,14 @@ Chaque rôle voit un menu adapté et ne peut ouvrir que les pages auxquelles il 
 
 ---
 
-## 🎨 Design & expérience
+## 🎨 Design
 
-- **Style épuré** inspiré d'Apple : beaucoup d'espace, typographie claire, hiérarchie visuelle nette.
-- **Une seule couleur d'accent** : `#0066cc` (liens sur fond sombre : `#2997ff`, focus : `#0071e3`).
-- **Palette neutre** : blanc, papier `#f5f5f7`, presque noir.
-- **Boutons en pilule**, une seule ombre de produit, aucune décoration inutile.
-- **Mode clair et mode sombre**, avec logo adapté à chaque thème.
-- **Mobile-first** et responsive sur tous les écrans (points de rupture : 1440, 1068, 834, 640, 480 px).
-- **Accessibilité** : rôles ARIA, navigation au clavier, libellés en français, contrastes soignés.
-- **SEO** : titres, descriptions, image de partage (Open Graph), favicon.
-- **Barre latérale rétractable** en mode bureau : icônes seules ou menu complet, avec mémorisation du choix.
+- Style épuré inspiré d'Apple : espace, typographie claire, hiérarchie nette.
+- Une seule couleur d'accent : `#0066cc` (liens sur fond sombre : `#2997ff`, focus : `#0071e3`).
+- Palette neutre : blanc, papier `#f5f5f7`, presque noir. Boutons en pilule, une seule ombre.
+- Mode clair / sombre, mobile-first, responsive (1440, 1068, 834, 640, 480 px).
+- Accessible : rôles ARIA, navigation au clavier, contrastes soignés.
+- Barre latérale rétractable en mode bureau, avec mémorisation du choix.
 
 ---
 
@@ -150,45 +129,34 @@ Chaque rôle voit un menu adapté et ne peut ouvrir que les pages auxquelles il 
 |---|---|
 | Structure | **HTML5** sémantique |
 | Style | **CSS3** personnalisé + **Tailwind CSS** (via CDN) |
-| Logique | **JavaScript** vanilla (modules organisés en `window.Sabil*`) |
+| Logique | **JavaScript** vanilla, organisé en modules |
 | Stockage | **localStorage** du navigateur |
-| Outils | Aucun framework, aucun bundler : le projet s'ouvre directement |
+| Outils | Aucun framework, aucun bundler |
 
-### Organisation du JavaScript
-
-| Fichier | Responsabilité |
-|---|---|
-| `js/config.js` | Configuration : rôles, pages, droits d'accès, thème |
-| `js/data.js` | Couche de données (données de démonstration + lecture/écriture locale) |
-| `js/auth.js` | Session, connexion, 2FA, tentatives échouées |
-| `js/settings.js` | Paramètres du site, identité, sécurité, thème |
-| `js/ui.js` | Composants d'interface : icônes, dialogues, notifications, impression |
-| `js/layout.js` | Coquille de l'application : barre latérale, barre supérieure, navigation |
-| `js/landing.js` | Comportements du site vitrine |
-| `js/<page>.js` | Logique propre à chaque page (clients, devis, sinistres, etc.) |
+Les modules principaux : `config.js` (rôles, pages, droits), `data.js` (données locales), `auth.js` (session, 2FA), `settings.js` (paramètres), `ui.js` (interface, impression), `layout.js` (coquille de l'application), `landing.js` (site vitrine), puis un fichier par page (`clients.js`, `devis.js`, `sinistres.js`…).
 
 ---
 
 ## 💾 État actuel : front-end et stockage local
 
-À ce stade, le projet est **uniquement front-end** :
+- **Technologies** : HTML, CSS et JavaScript, sans serveur ni base de données.
+- **Données** : stockées localement dans le navigateur (`localStorage`) : clients, véhicules, devis, polices, paiements, sinistres, utilisateurs, paramètres, journal d'audit.
+- **Conséquence** : les données restent sur le poste et le navigateur utilisés.
 
-- **Technologies** : HTML, CSS et JavaScript (aucun serveur, aucune base de données).
-- **Données** : stockées **localement dans le navigateur** avec `localStorage` (clients, véhicules, devis, polices, paiements, sinistres, utilisateurs, paramètres, journal d'audit).
-- **Conséquence** : les données restent sur le poste et le navigateur utilisés. Elles ne sont pas partagées entre appareils.
-
-> ⚠️ Ce n'est pas un système de production : les mots de passe de démonstration sont visibles dans le code et la sécurité réelle sera assurée par le backend.
+> ⚠️ Ce n'est pas un système de production : les mots de passe de démonstration sont visibles dans le code, la sécurité réelle sera assurée par le backend.
 
 ---
 
 ## 🚀 Perspectives : backend, base de données et MERISE
 
-La suite du projet est déjà planifiée :
+À ce jour, je n'ai pas encore terminé la phase d'analyse du projet : l'étude MERISE et la création des tables de la base de données sont **en cours**. Voici les étapes que je vais réaliser par la suite :
 
-1. **Analyse MERISE** : modélisation du système d'information (MCD, MLD, MPD) pour structurer les données et les règles de gestion.
-2. **Base de données** : création d'une base relationnelle à partir du modèle MERISE.
-3. **Backend** : API et authentification sécurisée, remplacement de `localStorage` par de vrais appels réseau.
+1. **Analyse MERISE** : modélisation du système d'information avec le **MCD** (modèle conceptuel de données) et le **MLD** (modèle logique de données).
+2. **Base de données** : création des tables de la base relationnelle à partir du MLD.
+3. **Backend** : API et authentification sécurisée, remplacement de `localStorage` par une vraie base de données.
 4. **Fonctions avancées** : gestion réelle des rôles, envoi d'e-mails, documents PDF, statistiques.
+
+Une fois cette phase terminée, je modifierai le projet pour lui ajouter une base de données et un stockage côté serveur.
 
 ---
 
@@ -196,22 +164,16 @@ La suite du projet est déjà planifiée :
 
 Aucune installation n'est nécessaire.
 
-**Option 1 — Ouvrir directement :**
-double-cliquer sur `index.html`.
-
-**Option 2 — Avec un petit serveur local (recommandé) :**
+- **Option 1** : double-cliquer sur `index.html`.
+- **Option 2** : lancer un petit serveur local :
 
 ```bash
-# Avec Python
 python -m http.server 8080
-
-# Ou avec Node.js
+# ou
 npx serve .
 ```
 
-Puis ouvrir : <http://localhost:8080>
-
-Le site vitrine s'affiche sur `index.html`. Pour entrer dans l'espace de gestion : ouvrir `login.html` et utiliser un compte de démonstration.
+Puis ouvrir <http://localhost:8080>. Pour l'espace de gestion : ouvrir `login.html` et utiliser un compte de démonstration.
 
 ---
 
@@ -244,36 +206,14 @@ Sabil-Assurance/
 
 ---
 
-## 🧠 Ce que ce projet m'a appris
-
-- **Concevoir** une expérience complète, du site vitrine à l'espace métier.
-- **Structurer** une application en modules clairs et maintenables.
-- **Penser produit** : rôles, parcours utilisateur, cohérence, accessibilité, responsive.
-- **Collaborer avec l'IA** : formuler des demandes précises, tester, corriger, itérer.
-- **Adopter une démarche professionnelle** : partitionner le travail, documenter, préparer la modélisation MERISE.
-
-### 💼 Paragraphe prêt pour LinkedIn
-
-> 🚀 Fier de vous présenter mon premier projet réalisé en **vibe coding** avec l'intelligence artificielle : **Sabil Assurance**, un site vitrine et un espace de gestion pour une agence d'assurance automobile à Berrechid.
->
-> Le projet est 100 % front-end (HTML, CSS, JavaScript) et enregistre les données localement dans le navigateur. Il gère les clients, véhicules, devis, polices, paiements et sinistres, avec 4 profils (administrateur, agent, gestionnaire sinistres, client), mode clair/sombre, design responsive et documents imprimables.
->
-> Ce projet est ma façon de suivre l'époque : utiliser l'IA comme partenaire de développement pour transformer une idée en application concrète. Prochaine étape : l'analyse **MERISE**, puis le backend et la base de données.
->
-> 🔗 Code source : [github.com/1sMustapha/Sabil-Assurance](https://github.com/1sMustapha/Sabil-Assurance)
-
----
-
 ## 👤 Auteur
 
-**Mustapha Kassimi**
-
-- GitHub : [@1sMustapha](https://github.com/1sMustapha)
+**Mustapha Kassimi** — GitHub : [@1sMustapha](https://github.com/1sMustapha)
 
 ---
 
 <div align="center">
 
-**Sabil Assurance** — *L'assurance auto, sans le charabia.*
+**Sabil Assurance** — *Roulez l'esprit tranquille, nous nous occupons du reste.*
 
 </div>

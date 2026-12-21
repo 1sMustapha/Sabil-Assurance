@@ -54,7 +54,7 @@ body.lp-page{background:var(--bg);color:var(--ink);overflow-x:clip}
 .lp-tag::before{display:none}
 .lp-h1{font-family:var(--display);font-size:56px;font-weight:600;letter-spacing:-.03em;line-height:1.07;color:var(--ink)}
 .lp-h1__mark{display:inline;margin:0;padding:0;background:none;color:inherit;border-radius:0}
-.lp-lead{margin:20px auto 0;max-width:44ch;font-size:clamp(19px,2vw,24px);font-weight:300;line-height:1.4;letter-spacing:-.01em;color:var(--muted)}
+.lp-lead{margin:20px auto 0;max-width:62ch;font-size:clamp(16px,1.35vw,19px);font-weight:300;line-height:1.45;letter-spacing:-.01em;color:var(--muted)}
 .lp-hero__actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:30px}
 .lp-rating{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 26px;margin-top:30px;padding-top:0;border-top:0}
 .lp-rating__stars{display:inline-flex;gap:2px;color:var(--ink)}
@@ -386,7 +386,7 @@ html.js-reveal .reveal.is-visible{opacity:1;transform:none}
 @media (max-width:640px){
   .lp-h1{font-size:34px}
   .lp-hero{padding:44px 0 56px}
-  .lp-lead{font-size:19px}
+  .lp-lead{font-size:16px}
   .lp-section{padding:56px 0}
   .lp-cta__inner{padding:60px 22px}
   .lp-text{font-size:17px}
