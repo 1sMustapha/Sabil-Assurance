@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f5f7">
+  <script>(function(){try{var t=localStorage.getItem("sabil_assurance_theme_v2");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);document.documentElement.style.colorScheme=t;}catch(e){}})();</script>
+  <meta name="description" content="Préférences d'affichage Sabil Assurance : thème clair ou sombre et couleur de l'interface.">
+  <title>Préférences d'affichage — Sabil Assurance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js?v=20"></script>
+  <link rel="stylesheet" href="css/style.css?v=53">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <header class="app-header" id="app-header"></header>
+  <aside class="app-sidebar" id="app-sidebar" aria-label="Menu de l'application"></aside>
+
+  <main class="main-panel" id="main-content" tabindex="-1">
+    <header class="page-hero px-5 py-8 sm:px-7">
+      <div class="hero-decor" aria-hidden="true"><span class="hero-orb hero-orb--blue"></span><span class="hero-orb hero-orb--coral"></span><span class="hero-ring"></span></div>
+      <div class="relative z-[1] flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+        <div>
+          <p class="eyebrow">Compte &amp; affichage</p>
+          <h1 class="page-title">Préférences d'affichage</h1>
+          <p class="page-subtitle">Choisissez l'apparence de votre espace. Le thème et la couleur s'appliquent immédiatement à la navigation, aux boutons et aux cartes.</p>
+        </div>
+        <a class="btn-outline" href="profil.html">Modifier mon profil</a>
+      </div>
+    </header>
+
+    <div class="px-5 py-6 sm:px-7">
+      <div class="grid gap-[18px]">
+        <section class="profile-card" aria-labelledby="theme-title">
+          <div class="profile-section__head">
+            <div>
+              <h2 id="theme-title">Mode d'affichage</h2>
+              <p>Passez du mode clair au mode sombre. Votre choix est conservé dans votre compte.</p>
+            </div>
+            <span class="settings-badge">Thème</span>
+          </div>
+          <div class="theme-cards" role="group" aria-label="Thème d'affichage">
+            <button type="button" class="theme-card" data-theme-choice="light">
+              <span class="theme-card__preview" aria-hidden="true"><span></span><span></span></span>
+              <span class="theme-card__body"><span class="theme-card__title">Thème clair <span class="theme-card__check" data-icon="check"></span></span><span class="theme-card__hint">Fond blanc et papier, texte noir, bleu d'action.</span></span>
+            </button>
+            <button type="button" class="theme-card" data-theme-choice="dark">
+              <span class="theme-card__preview" aria-hidden="true"><span></span><span></span></span>
+              <span class="theme-card__body"><span class="theme-card__title">Thème sombre <span class="theme-card__check" data-icon="check"></span></span><span class="theme-card__hint">Fond noir, surfaces anthracite et bleu clair.</span></span>
+            </button>
+          </div>
+        </section>
+
+        <section class="profile-card" aria-labelledby="accent-title">
+          <div class="profile-section__head">
+            <div>
+              <h2 id="accent-title">Couleur de l'interface</h2>
+              <p>Un seul bleu d'action colore les boutons, les liens et les accents de votre espace.</p>
+            </div>
+            <span class="settings-badge">Identité</span>
+          </div>
+          <div class="accent-grid" role="group" aria-label="Couleur de l'interface">
+            <button type="button" class="accent-card" data-accent-choice="blue" style="--swatch:#0066cc" aria-pressed="false"><span class="accent-card__swatch"></span><span class="accent-card__name">Bleu d'action</span><span class="accent-card__check" data-icon="check"></span></button>
+          </div>
+          <div class="preference-preview" aria-label="Aperçu de l'interface">
+            <div class="preference-preview__bar">
+              <span class="preference-preview__brand">Sabil Assurance</span>
+              <span class="preference-preview__nav"><span>Tableau de bord</span><span>Clients</span><span>Devis</span><span>Polices</span></span>
+              <span class="preference-preview__avatar">MK</span>
+            </div>
+            <div class="preference-preview__body">
+              <span class="preference-preview__lines"><span class="preference-preview__line"></span><span class="preference-preview__line"></span><span class="preference-preview__line"></span></span>
+              <span class="preference-preview__button">Nouveau devis</span>
+            </div>
+          </div>
+          <p class="settings-note">Ces préférences sont enregistrées dans votre compte et appliquées à votre prochaine visite. Le bouton lune/soleil de la barre supérieure reste disponible à tout moment.</p>
+          <div class="profile-actions">
+            <button type="button" class="btn-outline" id="preferences-reset">Réinitialiser l'apparence</button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer class="page-footer"><span>Sabil Assurance · Préférences d'affichage</span><span>Données de démonstration · 2026</span></footer>
+  </main>
+
+  <script src="js/config.js?v=21"></script>
+  <script src="js/settings.js?v=23"></script>
+  <script src="js/data.js?v=22"></script>
+  <script src="js/auth.js?v=17"></script>
+  <script src="js/ui.js?v=20"></script>
+  <script src="js/layout.js?v=32"></script>
+  <script src="js/preferences.js?v=3"></script>
+</body>
+</html>

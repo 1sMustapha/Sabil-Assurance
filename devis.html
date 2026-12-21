@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f5f7">
+  <script>(function(){try{var t=localStorage.getItem("sabil_assurance_theme_v2");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);document.documentElement.style.colorScheme=t;}catch(e){}})();</script>
+  <meta name="description" content="Devis d'assurance automobile Sabil Assurance : garanties, franchises, primes et validité de 30 jours.">
+  <title>Devis — Sabil Assurance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js?v=20"></script>
+  <link rel="stylesheet" href="css/style.css?v=53">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <header class="app-header" id="app-header"></header>
+  <aside class="app-sidebar" id="app-sidebar" aria-label="Menu de l'application"></aside>
+
+  <main class="main-panel" id="main-content" tabindex="-1">
+    <header class="page-hero px-5 py-8 sm:px-7">
+      <div class="hero-decor" aria-hidden="true"><span class="hero-orb hero-orb--blue"></span><span class="hero-orb hero-orb--coral"></span><span class="hero-orb hero-orb--sand"></span><span class="hero-ring"></span></div>
+      <div class="relative z-[1] flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+        <div>
+          <p class="eyebrow">Propositions d'assurance</p>
+          <h1 class="page-title">Devis</h1>
+          <p class="page-subtitle">Établissez une proposition claire, ajustez les garanties et présentez une prime TTC valable 30 jours.</p>
+        </div>
+        <div class="flex shrink-0 flex-wrap items-center gap-2">
+          <span class="font-mono text-[10px] uppercase tracking-[.1em] text-gris" id="quotes-count">— devis</span>
+          <button type="button" class="btn-skew" id="open-quote-dialog">
+            <span class="btn-skew__label">Nouveau devis</span>
+            <span class="btn-skew__arrow"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="px-5 py-6 sm:px-7">
+      <section aria-labelledby="quotes-list-title">
+        <div class="mb-4 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <h2 class="section-heading" id="quotes-list-title">Suivi des propositions</h2>
+            <p class="section-sub">Un devis reste valable 30 jours. Au-delà, son statut passe automatiquement à « Expiré ».</p>
+          </div>
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-center">
+            <div class="relative">
+              <label class="sr-only" for="quote-search">Rechercher un devis</label>
+              <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-gris" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span>
+              <input class="form-control w-full pl-9 sm:w-[260px]" type="search" id="quote-search" placeholder="N° de devis, client, véhicule…" autocomplete="off">
+            </div>
+            <div><label class="sr-only" for="quote-status-filter">Filtrer par statut</label><select class="form-control w-full sm:w-[160px]" id="quote-status-filter"><option value="">Tous les statuts</option><option value="En attente">En attente</option><option value="Accepté">Accepté</option><option value="Expiré">Expiré</option></select></div>
+          </div>
+        </div>
+        <div id="quote-bulk"></div>
+<div class="table-shell">
+          <table class="data-table" aria-describedby="quotes-count">
+            <thead><tr><th scope="col">Devis</th><th scope="col">Client</th><th scope="col">Véhicule</th><th scope="col">Prime nette</th><th scope="col">Taxes</th><th scope="col">Total TTC</th><th scope="col">Validité</th><th scope="col">Statut</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead>
+            <tbody id="quotes-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <footer class="page-footer"><span>Sabil Assurance · Devis automobile</span><span>Validité 30 jours · 2026</span></footer>
+  </main>
+
+  <dialog class="app-dialog" id="quote-dialog" data-size="lg" aria-labelledby="quote-dialog-title">
+    <div class="dialog-card">
+      <header class="dialog-header">
+        <div><p class="dialog-kicker" id="quote-dialog-kicker">Nouvelle proposition</p><h2 class="dialog-title" id="quote-dialog-title">Établir un devis</h2></div>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Fermer la fenêtre"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      </header>
+      <form id="quote-form" novalidate>
+<input type="hidden" id="quote-id" name="id" value="">
+        <div class="dialog-body">
+          <div class="form-error" role="alert"></div>
+          <fieldset class="form-section">
+            <legend>Assuré et véhicule</legend>
+            <div class="form-grid form-grid--2">
+              <div class="field"><label class="field-label" for="quote-client">Client *</label><select class="form-control" id="quote-client" name="client_id" required><option value="">Sélectionner un client</option></select></div>
+              <div class="field"><label class="field-label" for="quote-vehicle">Véhicule *</label><select class="form-control" id="quote-vehicle" name="vehicule_id" required disabled><option value="">Sélectionner d'abord un client</option></select></div>
+              <div class="field"><label class="field-label" for="quote-emission">Date d'émission</label><input class="form-control" id="quote-emission" name="date_emission" type="date" readonly></div>
+              <div class="field"><label class="field-label" for="quote-validite">Valable jusqu'au</label><input class="form-control" id="quote-validite" name="date_validite" type="date" aria-label="Date de validité du devis"></div>
+              <div class="field"><label class="field-label" for="quote-agency">Agence</label><input class="form-control" id="quote-agency" name="agence" type="text" readonly></div>
+              <div class="field"><label class="field-label" for="quote-advisor">Conseiller</label><input class="form-control" id="quote-advisor" name="conseiller" type="text" readonly></div>
+              <div class="field"><label class="field-label" for="quote-market">Valeur vénale (MAD)</label><input class="form-control" id="quote-market" name="valeur_venale" type="number" readonly></div>
+              <div class="field"><label class="field-label" for="quote-vehicle-note">Véhicule sélectionné</label><input class="form-control" id="quote-vehicle-note" type="text" readonly placeholder="—"></div>
+            </div>
+          </fieldset>
+          <fieldset class="form-section">
+            <legend>Garanties et franchises</legend>
+            <div class="table-shell">
+              <table class="data-table" style="min-width:600px">
+                <thead><tr><th scope="col">Garantie</th><th scope="col">Plafond</th><th scope="col">Franchise</th><th scope="col" class="text-right">Prime</th></tr></thead>
+                <tbody id="quote-guarantees"></tbody>
+              </table>
+            </div>
+            <p class="mt-2 text-[11px] leading-5 text-gris">La responsabilité civile est obligatoire. Les autres garanties sont facultatives et leur prime s'ajoute à la prime nette.</p>
+          </fieldset>
+          <fieldset class="form-section">
+            <legend>Prime et taxes</legend>
+            <div class="grid gap-4 sm:grid-cols-[1fr_1.15fr] sm:items-start">
+              <div class="field">
+                <label class="field-label" for="quote-taxes">Taxes à ajouter (MAD) *</label>
+                <input class="form-control" id="quote-taxes" name="taxes" type="number" min="0" step="0.01" value="0" required>
+                <p class="field-hint">Saisissez le montant des taxes applicables. Le total TTC est calculé automatiquement.</p>
+              </div>
+              <div class="rounded-lg border border-bordure bg-surface-2 p-4">
+                <div class="flex items-center justify-between gap-3 py-1 text-[13px]"><span class="text-gris">Prime nette</span><strong id="quote-net">0 MAD</strong></div>
+                <div class="flex items-center justify-between gap-3 py-1 text-[13px]"><span class="text-gris">Taxes</span><strong id="quote-tax">0 MAD</strong></div>
+                <div class="mt-2 flex items-center justify-between gap-3 border-t border-bordure pt-3"><span class="font-mono text-[10px] uppercase tracking-[.09em] text-gris">Total TTC</span><strong class="text-[19px] font-normal tracking-[-.03em]" id="quote-total">0 MAD</strong></div>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+        <footer class="dialog-footer">
+          <button type="button" class="btn-outline" data-close-dialog>Annuler</button>
+          <button type="submit" class="btn-skew"><span class="btn-skew__label">Enregistrer le devis</span><span class="btn-skew__arrow"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+        </footer>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="app-dialog" id="quote-detail-dialog" data-size="lg" aria-labelledby="quote-detail-title">
+    <div class="dialog-card">
+      <header class="dialog-header">
+        <div><p class="dialog-kicker">Détail de la proposition</p><h2 class="dialog-title" id="quote-detail-title">Devis</h2></div>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Fermer la fenêtre"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      </header>
+      <div class="dialog-body" id="quote-detail-body"></div>
+      <footer class="dialog-footer">
+        <button type="button" class="btn-outline" data-close-dialog>Fermer</button>
+        <a class="btn-outline" id="quote-policy-link" href="polices.html" hidden>Créer la police</a>
+        <button type="button" class="btn-skew" id="accept-quote" hidden><span class="btn-skew__label">Accepter le devis</span><span class="btn-skew__arrow"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg></span></button>
+        <button type="button" class="btn-skew" id="print-quote"><span class="btn-skew__label">Imprimer le devis</span><span class="btn-skew__arrow"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span></button>
+      </footer>
+    </div>
+  </dialog>
+
+  <div id="print-area"></div>
+  <script src="js/config.js?v=21"></script>
+  <script src="js/settings.js?v=23"></script>
+  <script src="js/data.js?v=22"></script>
+  <script src="js/auth.js?v=17"></script>
+  <script src="js/ui.js?v=20"></script>
+  <script src="js/layout.js?v=32"></script>
+  <script src="js/devis.js?v=12"></script>
+</body>
+</html>

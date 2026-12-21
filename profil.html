@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f5f7">
+  <script>(function(){try{var t=localStorage.getItem("sabil_assurance_theme_v2");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);document.documentElement.style.colorScheme=t;}catch(e){}})();</script>
+  <meta name="description" content="Modifier mon profil Sabil Assurance : photo, coordonnées et informations du compte.">
+  <title>Modifier mon profil — Sabil Assurance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js?v=20"></script>
+  <link rel="stylesheet" href="css/style.css?v=53">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <header class="app-header" id="app-header"></header>
+  <aside class="app-sidebar" id="app-sidebar" aria-label="Menu de l'application"></aside>
+
+  <main class="main-panel" id="main-content" tabindex="-1">
+    <header class="page-hero px-5 py-8 sm:px-7">
+      <div class="hero-decor" aria-hidden="true"><span class="hero-orb hero-orb--blue"></span><span class="hero-orb hero-orb--coral"></span><span class="hero-ring"></span></div>
+      <div class="relative z-[1] flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+        <div>
+          <p class="eyebrow">Compte &amp; profil</p>
+          <h1 class="page-title">Modifier mon profil</h1>
+          <p class="page-subtitle">Mettez à jour votre photo, votre nom et vos coordonnées. Votre adresse e-mail et votre sécurité se gèrent depuis des pages dédiées.</p>
+        </div>
+        <a class="btn-outline" href="dashboard.html">Retour au tableau de bord</a>
+      </div>
+    </header>
+
+    <div class="px-5 py-6 sm:px-7">
+      <div class="profile-layout">
+        <aside class="profile-card profile-identity" aria-labelledby="profile-identity-title">
+          <span class="profile-avatar" id="profile-avatar" aria-hidden="true">—</span>
+          <div>
+            <h2 class="text-[16px] font-semibold" id="profile-identity-title"><span id="profile-name">—</span></h2>
+            <p class="mt-1 font-mono text-[9px] uppercase tracking-[.1em] text-gris" id="profile-role">—</p>
+            <p class="mt-1 text-[11.5px] text-gris" id="profile-fonction">—</p>
+          </div>
+          <div class="profile-meta">
+            <div class="profile-meta__row"><span>Agence</span><span id="profile-agence">—</span></div>
+            <div class="profile-meta__row"><span>Téléphone</span><span id="profile-telephone">—</span></div>
+            <div class="profile-meta__row"><span>Dernier accès</span><span id="profile-acces">—</span></div>
+            <div class="profile-meta__row"><span>Compte créé le</span><span id="profile-cree">—</span></div>
+          </div>
+          <p class="settings-note">Votre identifiant de connexion est votre adresse e-mail. Pour le modifier, rendez-vous dans « Sécurité du compte ».</p>
+          <div class="mt-3 grid w-full gap-2">
+            <a class="btn-outline w-full justify-center" href="securite.html">Sécurité du compte</a>
+            <a class="btn-outline w-full justify-center" href="preferences.html">Préférences d'affichage</a>
+          </div>
+        </aside>
+
+        <div>
+          <section class="profile-card profile-section" id="informations" aria-labelledby="profil-infos-title">
+            <div class="profile-section__head">
+              <div>
+                <h2 id="profil-infos-title">Informations du compte</h2>
+                <p>Ces coordonnées apparaissent dans vos échanges avec l'agence et sur vos documents.</p>
+              </div>
+              <span class="settings-badge">Profil</span>
+            </div>
+            <form id="profil-form" class="profile-form" novalidate>
+              <div class="form-error" role="alert"></div>
+              <div class="profile-photo">
+                <div class="profile-photo__preview" id="photo-preview" aria-hidden="true">—</div>
+                <div class="profile-photo__body">
+                  <p class="profile-photo__title">Photo de profil</p>
+                  <p class="profile-photo__hint">JPG, PNG ou WebP. L'image est redimensionnée et enregistrée dans votre compte.</p>
+                  <div class="profile-photo__actions">
+                    <label class="btn-outline" for="photo-input">Choisir une photo</label>
+                    <input class="profile-photo__input" type="file" id="photo-input" accept="image/png,image/jpeg,image/webp">
+                    <button type="button" class="btn-outline" id="photo-remove" hidden>Retirer</button>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="profil-nom">Nom et prénom</label>
+                <input class="form-control" type="text" id="profil-nom" name="nom_complet" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label class="field-label" for="profil-fonction-input">Fonction / poste</label>
+                <input class="form-control" type="text" id="profil-fonction-input" name="fonction" autocomplete="organization-title" placeholder="Ex. Conseiller assurance">
+              </div>
+              <div class="field">
+                <label class="field-label" for="profil-telephone">Téléphone</label>
+                <input class="form-control" type="tel" id="profil-telephone" name="telephone" autocomplete="tel" placeholder="06 00 00 00 00">
+              </div>
+              <div class="field">
+                <label class="field-label" for="profil-agence-input">Agence de rattachement</label>
+                <input class="form-control" type="text" id="profil-agence-input" value="Berrechid" readonly aria-readonly="true">
+              </div>
+              <div class="field field--full">
+                <label class="field-label" for="profil-email">Adresse e-mail de connexion</label>
+                <input class="form-control" type="email" id="profil-email" value="" readonly aria-readonly="true">
+                <p class="mt-2 text-[11px] text-gris">La modification de l'adresse e-mail se fait dans <a class="font-semibold text-action underline underline-offset-2" href="securite.html">Sécurité du compte</a>.</p>
+              </div>
+              <div class="profile-actions field--full">
+                <button type="reset" class="btn-outline">Annuler</button>
+                <button type="submit" class="btn-skew"><span class="btn-skew__label">Enregistrer les modifications</span><span class="btn-skew__arrow">→</span></button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer"><span>Sabil Assurance · Modifier mon profil</span><span>Données de démonstration · 2026</span></footer>
+  </main>
+
+  <script src="js/config.js?v=21"></script>
+  <script src="js/settings.js?v=23"></script>
+  <script src="js/data.js?v=22"></script>
+  <script src="js/auth.js?v=17"></script>
+  <script src="js/ui.js?v=20"></script>
+  <script src="js/layout.js?v=32"></script>
+  <script src="js/profil.js?v=13"></script>
+</body>
+</html>

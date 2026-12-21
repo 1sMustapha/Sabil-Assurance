@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f5f7">
+  <script>(function(){try{var t=localStorage.getItem("sabil_assurance_theme_v2");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);document.documentElement.style.colorScheme=t;}catch(e){}})();</script>
+  <meta name="description" content="Sécurité du compte Sabil Assurance : adresse e-mail, mot de passe et double authentification.">
+  <title>Sécurité du compte — Sabil Assurance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js?v=20"></script>
+  <link rel="stylesheet" href="css/style.css?v=53">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <header class="app-header" id="app-header"></header>
+  <aside class="app-sidebar" id="app-sidebar" aria-label="Menu de l'application"></aside>
+
+  <main class="main-panel" id="main-content" tabindex="-1">
+    <header class="page-hero px-5 py-8 sm:px-7">
+      <div class="hero-decor" aria-hidden="true"><span class="hero-orb hero-orb--blue"></span><span class="hero-orb hero-orb--coral"></span><span class="hero-ring"></span></div>
+      <div class="relative z-[1] flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+        <div>
+          <p class="eyebrow">Compte &amp; sécurité</p>
+          <h1 class="page-title">Sécurité du compte</h1>
+          <p class="page-subtitle">Protégez votre accès : modifiez votre adresse e-mail, votre mot de passe et activez la double authentification.</p>
+        </div>
+        <a class="btn-outline" href="profil.html">Modifier mon profil</a>
+      </div>
+    </header>
+
+    <div class="px-5 py-6 sm:px-7">
+      <div class="profile-layout">
+        <aside class="profile-card profile-identity" aria-labelledby="security-summary-title">
+          <span class="security-state__icon" aria-hidden="true" data-icon="lock"></span>
+          <div>
+            <h2 class="text-[16px] font-semibold" id="security-summary-title">Votre accès</h2>
+            <p class="mt-1 text-[11.5px] text-gris">Les informations sensibles de votre compte.</p>
+          </div>
+          <div class="profile-meta">
+            <div class="profile-meta__row"><span>E-mail</span><span id="security-email">—</span></div>
+            <div class="profile-meta__row"><span>Double authentification</span><span id="security-2fa-summary">—</span></div>
+            <div class="profile-meta__row"><span>Dernier accès</span><span id="security-last-access">—</span></div>
+          </div>
+          <div class="security-tip">
+            <span data-icon="info"></span>
+            <span>Un mot de passe unique et la double authentification réduisent fortement le risque d'accès non autorisé.</span>
+          </div>
+          <div class="mt-2 grid w-full gap-2">
+            <a class="btn-outline w-full justify-center" href="preferences.html">Préférences d'affichage</a>
+            <a class="btn-outline w-full justify-center" href="profil.html">Modifier mon profil</a>
+          </div>
+        </aside>
+
+        <div class="grid gap-[18px]">
+          <section class="profile-card" aria-labelledby="email-title">
+            <div class="profile-section__head">
+              <div>
+                <h2 id="email-title">Adresse e-mail de connexion</h2>
+                <p>Cette adresse vous identifie et reçoit les notifications du compte.</p>
+              </div>
+              <span class="settings-badge">Identifiant</span>
+            </div>
+            <form id="email-form" class="profile-form" novalidate>
+              <div class="form-error" role="alert"></div>
+              <div class="field field--full">
+                <label class="field-label" for="security-email-input">Nouvelle adresse e-mail</label>
+                <input class="form-control" type="email" id="security-email-input" name="email" autocomplete="email" required>
+              </div>
+              <div class="field field--full">
+                <label class="field-label" for="email-password">Mot de passe actuel</label>
+                <input class="form-control" type="password" id="email-password" name="mot_de_passe" autocomplete="current-password" required>
+                <p class="mt-2 text-[11px] text-gris">Une confirmation par mot de passe est demandée pour sécuriser le changement.</p>
+              </div>
+              <div class="profile-actions field--full">
+                <button type="submit" class="btn-skew"><span class="btn-skew__label">Mettre à jour l'e-mail</span><span class="btn-skew__arrow">→</span></button>
+              </div>
+            </form>
+          </section>
+
+          <section class="profile-card" aria-labelledby="password-title">
+            <div class="profile-section__head">
+              <div>
+                <h2 id="password-title">Mot de passe</h2>
+                <p>Choisissez un mot de passe robuste et différent de vos autres comptes.</p>
+              </div>
+              <span class="settings-badge" id="password-min-hint">8 caractères min.</span>
+            </div>
+            <form id="password-form" class="profile-form" novalidate>
+              <div class="form-error" role="alert"></div>
+              <div class="field field--full">
+                <label class="field-label" for="mdp-actuel">Mot de passe actuel</label>
+                <input class="form-control" type="password" id="mdp-actuel" name="actuel" autocomplete="current-password" required>
+              </div>
+              <div class="field">
+                <label class="field-label" for="mdp-nouveau">Nouveau mot de passe</label>
+                <input class="form-control" type="password" id="mdp-nouveau" name="nouveau" autocomplete="new-password" required>
+              </div>
+              <div class="field">
+                <label class="field-label" for="mdp-confirmation">Confirmer le mot de passe</label>
+                <input class="form-control" type="password" id="mdp-confirmation" name="confirmation" autocomplete="new-password" required>
+              </div>
+              <div class="profile-actions field--full">
+                <button type="submit" class="btn-skew"><span class="btn-skew__label">Mettre à jour le mot de passe</span><span class="btn-skew__arrow">→</span></button>
+              </div>
+            </form>
+          </section>
+
+          <section class="profile-card" aria-labelledby="twofa-title">
+            <div class="profile-section__head">
+              <div>
+                <h2 id="twofa-title">Double authentification (2FA)</h2>
+                <p>Un code à 6 chiffres complète votre mot de passe à chaque connexion.</p>
+              </div>
+              <span class="settings-badge">Recommandé</span>
+            </div>
+            <div class="security-state" id="twofa-state">
+              <span class="security-state__icon" id="twofa-state-icon" aria-hidden="true"></span>
+              <div class="security-state__body">
+                <p class="security-state__title" id="twofa-state-title">Chargement…</p>
+                <p class="security-state__hint" id="twofa-state-hint"></p>
+              </div>
+              <div class="security-state__action">
+                <button type="button" class="btn-outline" id="twofa-action">Configurer</button>
+              </div>
+            </div>
+            <div class="security-tip">
+              <span data-icon="info"></span>
+              <span>Le code est vérifié à chaque connexion. Conservez-le en lieu sûr : sans lui, la connexion à votre compte sera bloquée.</span>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer"><span>Sabil Assurance · Sécurité du compte</span><span>Données de démonstration · 2026</span></footer>
+  </main>
+
+  <dialog class="app-dialog" id="twofa-dialog" data-size="sm" aria-labelledby="twofa-dialog-title">
+    <form class="dialog-card" id="twofa-form" novalidate>
+      <header class="dialog-header">
+        <div><p class="dialog-kicker">Protection du compte</p><h2 class="dialog-title" id="twofa-dialog-title">Activer la double authentification</h2></div>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Fermer la fenêtre" data-icon="close"></button>
+      </header>
+      <div class="dialog-body">
+        <div class="form-error" role="alert"></div>
+        <p class="text-[12.5px] leading-6 text-gris" id="twofa-dialog-copy">Choisissez un code de sécurité à 6 chiffres. Il vous sera demandé en plus de votre mot de passe.</p>
+        <div id="twofa-code-fields" class="mt-4 grid gap-3">
+          <div class="field">
+            <label class="field-label" for="twofa-code">Code de sécurité (6 chiffres)</label>
+            <input class="form-control security-code" type="text" id="twofa-code" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="off" placeholder="••••••">
+          </div>
+          <div class="field">
+            <label class="field-label" for="twofa-confirm">Confirmer le code</label>
+            <input class="form-control security-code" type="text" id="twofa-confirm" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="off" placeholder="••••••">
+          </div>
+        </div>
+        <div class="field mt-4">
+          <label class="field-label" for="twofa-password">Mot de passe actuel</label>
+          <input class="form-control" type="password" id="twofa-password" autocomplete="current-password" required>
+        </div>
+      </div>
+      <footer class="dialog-footer">
+        <button type="button" class="btn-outline" data-close-dialog>Annuler</button>
+        <button type="submit" class="btn-skew" id="twofa-submit"><span class="btn-skew__label">Activer la 2FA</span><span class="btn-skew__arrow">→</span></button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script src="js/config.js?v=21"></script>
+  <script src="js/settings.js?v=23"></script>
+  <script src="js/data.js?v=22"></script>
+  <script src="js/auth.js?v=17"></script>
+  <script src="js/ui.js?v=20"></script>
+  <script src="js/layout.js?v=32"></script>
+  <script src="js/securite.js?v=1"></script>
+</body>
+</html>
