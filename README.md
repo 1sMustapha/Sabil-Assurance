@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/logo-sabil.png" alt="Sabil Assurance" width="260">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-sabil-white.png">
+  <img src="assets/logo-sabil.png" alt="Sabil Assurance" width="260">
+</picture>
 
 ### Roulez l'esprit tranquille, nous nous occupons du reste.
 
@@ -19,11 +22,11 @@
 ## 🎥 Démonstration vidéo
 
 <p align="center">
-  <a href="assets/video/demo-sabil-assurance.mp4">
-    <img src="assets/video/demo-poster.jpg" alt="Démonstration vidéo de Sabil Assurance" width="900">
-  </a>
-  <br>
-  <a href="assets/video/demo-sabil-assurance.mp4"><b>▶ Regarder la vidéo de démonstration</b></a>
+  <img src="assets/video/demo-sabil-assurance.webp" alt="Démonstration vidéo de Sabil Assurance" width="900">
+</p>
+
+<p align="center">
+  <a href="assets/video/demo-sabil-assurance.mp4"><b>▶ Vidéo complète avec son (MP4)</b></a>
 </p>
 
 ---
