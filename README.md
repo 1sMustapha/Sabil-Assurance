@@ -16,6 +16,18 @@
 
 ---
 
+## 🎥 Démonstration vidéo
+
+<p align="center">
+  <a href="assets/video/demo-sabil-assurance.mp4">
+    <img src="assets/video/demo-poster.jpg" alt="Démonstration vidéo de Sabil Assurance" width="900">
+  </a>
+  <br>
+  <a href="assets/video/demo-sabil-assurance.mp4"><b>▶ Regarder la vidéo de démonstration</b></a>
+</p>
+
+---
+
 ## 📌 Présentation
 
 **Sabil Assurance** réunit deux parties :
